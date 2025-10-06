@@ -1,0 +1,49 @@
+LENOVO@Paul MINGW64 ~/documents/proyecto_comandos/documentos
+$ history
+    1  mkdir proyecto_comandos
+    2  cd proyecto_comandos
+    3  mkdir documentos imagenes scripts
+    4  cd documentos
+    5  echo "Primera línea" > notas.txt
+    6  echo "Segunda línea" >> notas.txt
+    7  echo "Tercera línea" >> notas.txt
+    8  cp notas.txt ../scripts/backup_notas.txt
+    9  mv ../scripts/backup_notas.txt ../imagenes/
+   10  cd ../documentos
+   11  cat notas.txt > resumen.txt
+   12  echo "Esta es una línea adicional en el resumen
+   13  echo "nueva linea de texto" >> resumen.txt
+   14  rm ../imagenes/backup_notas.txt
+   15  rmdir ../imagenes
+   16  history
+   17  history
+   18  cd documents
+   19  cd notas
+   20  touch notas.txt
+   21  cd notas
+   22  echo "Primera línea de notas" > notas.txt
+   23  echo "Segunda línea de notas" >> notas.txt
+   24  echo "Tercera línea de notas" >> notas.txt
+   25  cat notas.txt
+   26  cp notas.txt ../scripts/backup_notas.txt
+   27  cp notas.txt ../scripts/backup_notas.txt
+   28  mkdir proyecto_comandos
+   29  cd proyecto_comandos
+   30  cp notas.txt ../scripts/backup_notas.txt
+   31  mkdir documentos imagenes scripts
+   32  cd documentos
+   33  echo "Primera línea de notas" > notas.txt
+   34  echo "Segunda línea de notas" >> notas.txt
+   35  echo "Tercera línea de notas" >> notas.txt
+   36  cat notas.txt
+   37  cp notas.txt ../scripts/backup_notas.txt
+   38  mv ../scripts/backup_notas.txt ../imagenes/
+   39  touch resumen.txt
+   40  cat notas.txt > resumen.txt
+   41  cat notas.txt > resumen.txt
+   42  echo "Esta es una línea adicional en resumen.txt" >> resumen.txt
+   43  rm ../imagenes/backup_notas.txt
+   44  rmdir ../imagenes
+   45  history
+
+
