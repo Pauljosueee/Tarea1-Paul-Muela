@@ -49,27 +49,27 @@ Para realizar esta práctica, el estudiante necesita tener claros los siguientes
 **Paso 1:** Crear la carpeta principal y las subcarpetas necesarias.
 
 **Figura 1-1.** Ejemplo de estructura
-![Figura 1-1] (./evidencias/estructura.png)
+![Estructura](evidencias/estructura.png)
 
 **Paso 2:** Crear archivo notas.txt y agregar 3 lineas de texto.
 
 **Figura 1-2.** Manipulacion de datos
-![Figura 1-2] (./evidencias/manipulacion.png)
+![Manipulacion de datos](evidencias/manipulacion.png)
 
 **Paso 3:** Copiar el archivo notas.txt a la carpeta scripts y cambia su nombre a backup_notas.txt. Mover el archivo backup_notas.txt a la carpeta imágenes.
 
 **Figura 1-3.** Copiar, cambiar, mover
-![Figura 1-3] (./evidencias/copiar.png)
+![Copiar, cambiar y mover](evidencias/copiar.png)
 
 **Paso 4:** Crear un archivo llamado resumen.txt en documentos despues redireccionar el contenido de notas.txt a resumen.txt y por ultimo añadir una nueva línea de texto a resumen.txt sin sobrescribir su contenido.
 
-**Figura 1-4.** Copiar, cambiar, mover
-![Figura 1-4] (./evidencias/crear.png)
+**Figura 1-4.** Linea adicional
+![Linea adicional](evidencias/crear.png)
 
 **Paso 5:** Eliminar el archivo backup_notas.txt de la carpeta imágenes.
 
-**Figura 1-5.** Copiar, cambiar, mover
-![Figura 1-4] (./evidencias/eliminar.png)
+**Figura 1-5.** Eliminar
+![Eliminar](evidencias/eliminar.png)
 
 ## 9. Resultados esperados
 
